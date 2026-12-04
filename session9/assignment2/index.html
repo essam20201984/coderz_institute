@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أكاديمية الويب - لوحة الطالب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="top-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-title">أكاديمية الويب</span>
+          <span class="brand-subtitle">لوحة الطالب</span>
+        </div>
+
+        <div class="search-box">
+          <input
+            type="text"
+            placeholder="ابحث عن درس أو دورة"
+            aria-label="ابحث عن درس أو دورة"
+          />
+        </div>
+
+        <div class="user-profile">
+          <div class="avatar">س</div>
+          <div class="user-info">
+            <span class="user-name">سارة أحمد</span>
+            <span class="user-track">مسار تطوير الويب</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container dashboard-layout">
+      <aside class="card sidebar-menu">
+        <h2 class="sidebar-title">القائمة</h2>
+        <nav class="nav-list">
+          <a class="nav-item active">
+            <span>نظرة عامة</span>
+          </a>
+          <a class="nav-item">
+            <span>إحصائياتي</span>
+          </a>
+          <a class="nav-item">
+            <span>دوراتي</span>
+            <span class="badge-count">٥</span>
+          </a>
+          <a class="nav-item">
+            <span>المواعيد</span>
+            <span class="badge-count">٣</span>
+          </a>
+        </nav>
+      </aside>
+
+      <aside class="card sidebar-upcoming">
+        <h2 class="section-heading">المواعيد القادمة</h2>
+        <div class="upcoming-list">
+          <div class="upcoming-item">
+            <div class="date-box">
+              <span class="date-day">١٣</span>
+              <span class="date-month">ديسمبر</span>
+            </div>
+            <div class="upcoming-details">
+              <h3 class="upcoming-title">تسليم تطبيق Grid</h3>
+              <p class="upcoming-time">الأحد، ١١:٥٩ مساءً</p>
+            </div>
+          </div>
+
+          <div class="upcoming-item">
+            <div class="date-box">
+              <span class="date-day">١٥</span>
+              <span class="date-month">ديسمبر</span>
+            </div>
+            <div class="upcoming-details">
+              <h3 class="upcoming-title">اختبار Flexbox القصير</h3>
+              <p class="upcoming-time">الثلاثاء، ٦:٠٠ مساءً</p>
+            </div>
+          </div>
+
+          <div class="upcoming-item">
+            <div class="date-box">
+              <span class="date-day">١٧</span>
+              <span class="date-month">ديسمبر</span>
+            </div>
+            <div class="upcoming-details">
+              <h3 class="upcoming-title">مراجعة المشروع مع المدرب</h3>
+              <p class="upcoming-time">الخميس، ٥:٣٠ مساءً</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <section class="main-content">
+        <div class="welcome-banner">
+          <div class="welcome-text">
+            <span class="welcome-tag">الأسبوع الثالث في مسار تطوير الويب</span>
+            <h1 class="welcome-title">أهلاً سارة، تابعي من حيث توقفتِ</h1>
+            <p class="welcome-desc">
+              أنهيتِ ٦٠٪ من دورة Flexbox، وتبقت ٤ دروس قبل أن تبدئي مرحلة
+              التنسيق في مشروعك.
+            </p>
+          </div>
+          <a class="btn-primary">تابعي التعلّم</a>
+        </div>
+
+        <div class="stats-grid">
+          <div class="card stat-card">
+            <span class="stat-label">دروس مكتملة</span>
+            <strong class="stat-value">٢٤</strong>
+            <span class="stat-note">٤ دروس هذا الأسبوع</span>
+          </div>
+
+          <div class="card stat-card">
+            <span class="stat-label">ساعات التعلّم</span>
+            <strong class="stat-value">١٨</strong>
+            <span class="stat-note">خلال هذا الشهر</span>
+          </div>
+
+          <div class="card stat-card">
+            <span class="stat-label">أيام متتالية</span>
+            <strong class="stat-value">٧</strong>
+            <span class="stat-note">أطول سلسلة لكِ</span>
+          </div>
+
+          <div class="card stat-card">
+            <span class="stat-label">متوسط الاختبارات</span>
+            <strong class="stat-value">٨٥٪</strong>
+            <span class="stat-note">في آخر ٣ اختبارات</span>
+          </div>
+        </div>
+
+        <div class="courses-section">
+          <div class="courses-header">
+            <h2 class="section-heading">دوراتي</h2>
+            <span class="courses-count">٥ دورات مسجلة</span>
+          </div>
+
+          <div class="courses-grid">
+            <article class="card course-card featured-card">
+              <div class="course-top">
+                <span class="tag-pill tag-dark">مشروع</span>
+                <span class="status-pill status-dark">المرحلة ٢ من ٣</span>
+              </div>
+              <h3 class="course-title">مشروع الصفحة الشخصية</h3>
+              <p class="course-desc">
+                اجمعي ما تعلمتِه في صفحة واحدة: شريط تنقل، وبطاقات لأعمالك،
+                ونموذج تواصل يعمل على كل الشاشات.
+              </p>
+
+              <ul class="checklist">
+                <li class="check-done">
+                  <span class="check-icon">✓</span>
+                  <span>تخطيط أقسام الصفحة على الورق</span>
+                </li>
+                <li class="check-done">
+                  <span class="check-icon">✓</span>
+                  <span>بناء الهيكل باستخدام HTML</span>
+                </li>
+                <li class="check-current">
+                  <span class="check-icon">٣</span>
+                  <span>التنسيق والتجاوب باستخدام Flexbox وGrid</span>
+                </li>
+              </ul>
+
+              <div class="featured-bottom">
+                <div class="progress-track">
+                  <div
+                    class="progress-fill progress-white"
+                    style="width: 65%"
+                  ></div>
+                </div>
+                <div class="progress-meta">
+                  <span>مرحلتان من ٣</span>
+                  <span>٦٥٪</span>
+                </div>
+                <div class="featured-action">
+                  <a class="btn-white">متابعة المشروع</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card course-card">
+              <div class="course-top">
+                <span class="tag-pill tag-green">HTML</span>
+                <span class="status-pill status-done">مكتملة</span>
+              </div>
+              <h3 class="course-title">بناء صفحات الويب</h3>
+              <p class="course-desc">
+                العناوين والفقرات والروابط والصور والنماذج.
+              </p>
+              <div class="course-footer">
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 100%"></div>
+                </div>
+                <div class="progress-meta">
+                  <span>٨ من ٨ دروس</span>
+                  <span>١٠٠٪</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card course-card">
+              <div class="course-top">
+                <span class="tag-pill tag-green">CSS</span>
+                <span class="status-pill">قيد التعلّم</span>
+              </div>
+              <h3 class="course-title">تنسيق الصفحة</h3>
+              <p class="course-desc">
+                الألوان والخطوط والمسافات ونموذج الصندوق.
+              </p>
+              <div class="course-footer">
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 80%"></div>
+                </div>
+                <div class="progress-meta">
+                  <span>٨ من ١٠دروس</span>
+                  <span>٨٠٪</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card course-card">
+              <div class="course-top">
+                <span class="tag-pill tag-green">Flex</span>
+                <span class="status-pill">قيد التعلّم</span>
+              </div>
+              <h3 class="course-title">ترتيب العناصر</h3>
+              <p class="course-desc">
+                المحاذاة والتوزيع والالتفاف داخل صف أو عمود.
+              </p>
+              <div class="course-footer">
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 60%"></div>
+                </div>
+                <div class="progress-meta">
+                  <span>٦ من١٠ دروس</span>
+                  <span>٦٠٪</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card course-card">
+              <div class="course-top">
+                <span class="tag-pill tag-green">Grid</span>
+                <span class="status-pill">بدأت حديثاً</span>
+              </div>
+              <h3 class="course-title">الصفوف والأعمدة</h3>
+              <p class="course-desc">
+                شبكات البطاقات والمناطق المسماة والتجاوب.
+              </p>
+              <div class="course-footer">
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 30%"></div>
+                </div>
+                <div class="progress-meta">
+                  <span> ٣ من ١٠ دروس</span>
+                  <span>٣٠٪</span>
+                </div>
+              </div>
+            </article>
+
+            <a class="add-course-card">
+              <span class="plus-circle">+</span>
+              <strong class="add-title">أضيفي دورة جديدة</strong>
+              <span class="add-desc">دورتا JavaScript وGit بانتظارك.</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bottom-footer">
+      <div class="container footer-inner">
+        <span>أكاديمية الويب — لوحة الطالب</span>
+        <span>بيانات تجريبية لأغراض التدريب.</span>
+      </div>
+    </footer>
+  </body>
+</html>
