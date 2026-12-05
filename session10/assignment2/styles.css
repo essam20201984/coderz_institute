@@ -1,0 +1,271 @@
+/* المتغيرات اللونية المعتمدة */
+:root {
+  --bg-page: #F1F7F6;
+  --bg-surface: #FFFFFF;
+  --primary: #0F766E;
+  --primary-hover: #115E59;
+  --text-main: #163B3A;
+  --text-secondary: #587472;
+  --bg-soft: #DDF3EE;
+  --border-soft: #CFE3DF;
+}
+
+/* إعادة الضبط الأساسية */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Cairo", Tahoma, Arial, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.65;
+  overflow-x: hidden; /* منع تمدد عرض الصفحة أفقياً */
+}
+
+/* الحاوية: 92% وبحد أقصى 1080px */
+.container {
+  width: 92%;
+  max-width: 1080px;
+  margin-inline: auto;
+}
+
+/* الشريط العلوي */
+.site-header {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-soft);
+  padding-block: 16px;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-name {
+  color: var(--primary);
+  font-size: 1.35rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.brand-tagline {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* القسم الرئيسي */
+.main-section {
+  padding-block: 36px 40px;
+}
+
+.hero-intro {
+  margin-bottom: 32px;
+}
+
+.hero-kicker {
+  display: inline-block;
+  color: var(--primary);
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.hero-title {
+  font-size: clamp(1.75rem, 3vw, 1.85rem);
+  font-weight: 800;
+  color: var(--text-main);
+  line-height: 1.25;
+  margin-bottom: 6px;
+}
+
+.hero-subtitle {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+/* 1. صندوق الجلسات بارتفاع 300px مع تمرير داخلي */
+.schedule-box {
+  height: 300px;
+  overflow-y: auto;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 14px;
+  margin-bottom: 36px;
+  position: relative;
+}
+
+/* عنوان برنامج اليوم لاصق بأعلى الصندوق */
+.schedule-sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background-color: var(--primary);
+  color: var(--bg-surface);
+  padding: 14px 22px;
+}
+
+.schedule-sticky-header h2 {
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+/* قائمة الجلسات */
+.sessions-list {
+  list-style: none;
+}
+
+.session-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 22px;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.session-item:last-child {
+  border-bottom: none;
+}
+
+.session-time {
+  color: var(--primary);
+  font-weight: 800;
+  font-size: 0.95rem;
+  min-width: 48px;
+  padding-top: 2px;
+}
+
+.session-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 2px;
+}
+
+.session-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* 2. قسم شركاء اليوم */
+.partners-section {
+  margin-bottom: 32px;
+}
+
+.section-heading {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 14px;
+}
+
+/* صندوق التمرير الأفقي للشركاء فقط */
+.partners-scroll-box {
+  width: 100%;
+  overflow-x: auto;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 14px;
+  padding: 18px;
+}
+
+/* صف الشركاء بعرض 1218px ليكون أعرض من الحاوية (1080px) */
+.partners-row {
+  width: 1218px;
+  display: flex;
+  gap: 16px;
+}
+
+.partner-card {
+  flex: 1;
+  background-color: var(--bg-soft);
+  color: var(--primary);
+  font-weight: 800;
+  font-size: 1rem;
+  padding: 20px 16px;
+  border-radius: 10px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* بطاقات قبل حضورك والمساعدة */
+.prep-card,
+.help-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.card-heading {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 10px;
+}
+
+.prep-card p,
+.help-card p {
+  color: var(--text-main);
+  font-size: 0.95rem;
+}
+
+.prep-card p + p,
+.help-card p + p {
+  margin-top: 6px;
+}
+
+/* 3. رابط المساعدة الثابت (يبعد 20px عن الأسفل ونهاية السطر) */
+.floating-help-btn {
+  position: fixed;
+  inset-block-end: 20px;
+  inset-inline-end: 20px;
+  z-index: 100;
+  background-color: var(--primary);
+  color: var(--bg-surface);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 10px 22px;
+  border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(15, 118, 110, 0.25);
+  transition: background-color 0.2s ease;
+}
+
+.floating-help-btn:hover,
+.floating-help-btn:focus-visible {
+  background-color: var(--primary-hover);
+}
+
+/* التذييل مع مساحة سفلية تمنع تغطية المحتوى بزر المساعدة على الموبايل */
+.site-footer {
+  border-top: 1px solid var(--border-soft);
+  padding-block: 18px 80px;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 420px) {
+  .brand-name {
+    font-size: 1.15rem;
+  }
+
+  .brand-tagline {
+    font-size: 0.8rem;
+  }
+
+  .session-item {
+    padding-inline: 16px;
+  }
+}
